@@ -4,7 +4,7 @@ pull_request_rules:
       - or:
         - base=main
         - base~=^v.+$
-      - -status-success=DCO
+      - -check-success=DCO
     actions:
       label:
         remove:
@@ -20,7 +20,7 @@ pull_request_rules:
       - or:
         - base=main
         - base~=^v.+$
-      - status-success=DCO
+      - check-success=DCO
     actions:
       label:
         remove:
